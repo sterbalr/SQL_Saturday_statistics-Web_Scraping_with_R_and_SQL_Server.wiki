@@ -1,0 +1,3 @@
+Welcome to the SQL_Saturday_statistics-Web_Scraping_with_R_and_SQL_Server wiki!
+
+*http://sqlsaturday.com/
